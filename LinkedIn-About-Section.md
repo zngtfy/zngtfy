@@ -1,30 +1,29 @@
-Senior backend and platform engineer with 16+ years of experience building distributed systems across fintech, enterprise, and analytics domains.
+Senior Backend / Platform Engineer focused on C#/.NET, backend architecture, and distributed systems. My software engineering career dates back to 2008, spanning enterprise systems, financial services, fintech, and data-intensive products.
 
-I work across the full stack — from domain-driven backend services and event-driven architecture to Kubernetes platform infrastructure, GitOps delivery, and cloud deployment. My focus is on reliability, operational correctness, and end-to-end system ownership.
+C#/.NET is my strongest technology stack, complemented by backend development with Java/Spring Boot and Go, and web delivery with Angular, React, and Next.js.
 
 ──────────────────────────────────────
 
-CSNP — Core Security Network Platform
+CSNP — Core Services Network Platform
 
-A self-directed platform engineering initiative I designed and built end-to-end to simulate real-world production constraints at system scale — modeled after real exchange architecture.
+I am developing CSNP as an independent, self-funded fintech project to validate architecture under realistic constraints.
 
-What I built:
-• 6 fintech bounded contexts (.NET 10, DDD, CQRS): Wallet, Payment, Trading, Ledger, Payout, Compliance
-• Reconciliation architecture across Wallet↔Ledger and Payment↔Provider boundaries with idempotency and exactly-once semantics
-• Event-driven reliability: Outbox/Inbox (MassTransit + RabbitMQ), Saga pattern for distributed transaction coordination
-• Infrastructure from bare-metal up: Proxmox → Terraform + Ansible → Kubernetes (kubeadm v1.35) → ArgoCD GitOps
-• AWS deployment: VPC multi-AZ, EKS with IRSA, ALB Ingress — full Internet→Pod flow verified
-• Zero Trust security: Keycloak OIDC/RBAC, HashiCorp Vault, pfSense 4-zone network segmentation, PCI-DSS v4.0 aligned
-• Load tested at 80 VUs for 5 minutes: 31,191 iterations, ~103 req/s, p(95)=649ms, 99.99% success rate
-• 185+ architectural documents: ADRs, C4/UML diagrams, HLD/LLD specs, runbooks, Day-0→Day-2 playbooks
+Selected engineering work:
+• Designed capabilities across six business domains—Wallet, Payment, Trading, Ledger, Payout, and Compliance—with .NET 10/C# core services and Go for Compliance.
+• Implemented event-driven integration with MassTransit and RabbitMQ using Outbox/Inbox, Saga, idempotency, and reconciliation across Wallet/Ledger and Payment/provider boundaries.
+• Developed trading workflows with in-memory order matching, price-time priority, circuit-breaker handling, and SignalR; built Go/Kafka/MongoDB workflows for KYC/AML.
+• Built React/Next.js and Angular applications using same-origin BFF routing and OIDC.
+• Established deployment paths with Proxmox, Terraform, Ansible, Docker, Kubernetes, Jenkins, Harbor, and ArgoCD. AWS deployments and smoke tests were performed in lab/staging environments.
+• I maintain architecture documentation and a role-based AI-assisted workflow with task specifications, independent review, and evidence-based acceptance.
 
 ──────────────────────────────────────
 
 Core strengths:
-• Backend architecture: Clean Architecture, DDD, CQRS, Outbox/Inbox, Saga, Reconciliation
-• Platform: Kubernetes (kubeadm + EKS), ArgoCD, Jenkins CI, Harbor, Helm
-• Cloud & IaC: AWS (VPC/EKS/ALB/IRSA), Terraform, Ansible, Proxmox
-• Security: Keycloak, HashiCorp Vault, Zero Trust, PCI-DSS
-• Languages & data: .NET 10/C#, Go, PostgreSQL, Redis, RabbitMQ, Kafka
+• Backend & architecture: C#/.NET, ASP.NET Core, API design, Clean Architecture, DDD, CQRS, microservices.
+• Distributed systems: Event-driven integration, Outbox/Inbox, Saga, idempotency, reconciliation, RabbitMQ, MassTransit, Kafka.
+• Databases: PostgreSQL, SQL Server, Oracle; additional MySQL experience; MongoDB and Redis.
+• Platform: Docker, Kubernetes, Helm, ArgoCD, Jenkins, Terraform, Ansible, Proxmox; Azure .NET delivery.
+• Identity & observability: Keycloak, OIDC, JWT, Vault, Prometheus, Grafana, Loki.
+• Technical leadership: Architecture reviews, engineering standards, mentoring, design trade-offs, and delivery planning.
 
-Open to senior backend, platform, or hybrid roles where I can contribute to building reliable distributed systems end-to-end — particularly in fintech or high-scale product environments.
+Open to Senior Backend Engineer, Senior .NET Engineer, Backend Tech Lead, and Backend / Platform Engineer roles, particularly in fintech, financial services, and reliable distributed systems.
